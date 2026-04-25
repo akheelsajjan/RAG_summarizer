@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Learning Path Generator</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body class="bg-gradient-to-br from-blue-500 to-purple-600 flex flex-col justify-center items-center p-4" style="width:370px; height:480px; min-width:370px; min-height:480px;">
+  <div class="bg-white rounded-xl shadow-lg p-6 w-full" style="max-width:340px; min-width:320px;">
+    <h1 class="text-2xl font-bold text-center mb-4 text-purple-700">AI Learning Path Generator</h1>
+    <form id="learning-form" class="flex flex-col gap-3">
+      <input id="topic-input" type="text" placeholder="Enter a topic (e.g., RAG, React Hooks)" class="border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-400" required>
+      <input id="api-key-input" type="password" placeholder="OpenAI API Key (sk-...)" class="border rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400" required>
+      <button id="generate-btn" type="submit" class="bg-gradient-to-r from-purple-500 to-blue-500 text-white font-semibold py-2 rounded shadow hover:from-blue-500 hover:to-purple-500 transition">Generate Learning Path</button>
+      <button id="test-api-btn" type="button" class="bg-gray-200 text-purple-700 font-semibold py-2 rounded shadow hover:bg-gray-300 transition mt-1">Test OpenAI API Key</button>
+    </form>
+    <div id="loading" class="hidden flex flex-col items-center mt-4">
+      <svg class="animate-spin h-8 w-8 text-purple-500 mb-2" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8z"></path></svg>
+      <span id="loading-text" class="text-purple-700 font-medium">Loading...</span>
+    </div>
+    <div id="error-message" class="hidden text-red-600 mt-2 text-center"></div>
+    <div id="test-api-result" class="hidden text-sm mt-2 text-center"></div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+/* content/learning-ui.css */
+#ai-learning-overlay {
+  font-family: 'Inter', sans-serif;
+  animation: fadeIn 0.4s;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.learning-progress-bar {
+  width: 80vw;
+  margin: 2rem auto 1rem auto;
+  background: #e0e7ff;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.learning-step-container {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 32px rgba(60, 60, 120, 0.15);
+  margin: 0 auto;
+  max-width: 700px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+.learning-nav button {
+  min-width: 80px;
+  margin: 0 0.5rem;
+  font-size: 1rem;
+}
